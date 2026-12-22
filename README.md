@@ -14,4 +14,4 @@ In short, I am **Utku Ün**.
 
 ---
 
-[— The Kurt's Path —](https://uruz-utku-un.github.io/)
+[— The Kurt's Path —](https://uruz-utku-un.github.io/tr/)
