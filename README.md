@@ -14,4 +14,8 @@ In short, I am **Utku Ün**.
 
 ---
 
+The starting point of the Kurt's Path - a gateway to my world of exploration,
+creation, and discovery. Where ideas take shape, projects come to life, 
+and different paths converge.
+
 [— The Kurt's Path —](https://uruz-utku-un-kurt.github.io/tr/)
