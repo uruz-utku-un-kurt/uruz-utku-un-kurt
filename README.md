@@ -2,7 +2,7 @@
 
 In short, I am **Utku Ün**.
 
-*I am Kurt.*
+***This is Uruz's path.***
 \
 ***This is Kurt's path.***
 \
